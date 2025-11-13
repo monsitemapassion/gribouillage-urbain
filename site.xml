@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<site>
+	<general>
+		<title>Les Papillons&#160;</title>
+		<sitemaxsize>200</sitemaxsize>
+		<author/>
+		<lastmodificationdate>
+			<year>2022</year>
+			<month>4</month>
+			<day>17</day>
+			<hour>2</hour>
+			<minute>9</minute>
+			<second>14</second>
+		</lastmodificationdate>
+		<reminders>[Remplacez ce texte avec une liste de vos notes personnelles ou des tâches à réaliser comme les exemples ci-dessous]{CRLF}- Chercher des images pour illustrer mes rubriques{CRLF}- Chercher mon identifiant et mon mot de passe pour publier mon site, et vérifier auprès de mon fournisseur/hébergeur s&apos;il faut activer l&apos;espace d&apos;hébergement personnel avant de pouvoir l&apos;utiliser{CRLF}- Ajouter mes amis à ma liste de contacts en étape de publication</reminders>
+		<isstarted>1</isstarted>
+		<vat/>
+		<payment used = "no"/>
+		<export/>
+		<disablerightclick>1</disablerightclick>
+		<disableIEimagetoolbar>1</disableIEimagetoolbar>
+		<twversion>2.8.1.537</twversion>
+		<passwordencryption>crypt</passwordencryption>
+		<lastpublicationdate>
+			<year>2022</year>
+			<month>4</month>
+			<day>17</day>
+			<hour>2</hour>
+			<minute>8</minute>
+			<second>34</second>
+		</lastpublicationdate>
+		<lastbackupdate>
+			<year>2022</year>
+			<month>4</month>
+			<day>17</day>
+			<hour>2</hour>
+			<minute>8</minute>
+			<second>59</second>
+		</lastbackupdate>
+		<adverttopicsave>1</adverttopicsave>
+		<searchengine>
+			<autorefphotoalbums>0</autorefphotoalbums>
+			<customparagkeywords>1</customparagkeywords>
+			<scanprotectedpage>0</scanprotectedpage>
+			<fastsearch>0</fastsearch>
+			<boldlinks>0</boldlinks>
+			<displayinfo>0</displayinfo>
+		</searchengine>
+		<ftype>none</ftype>
+		<msiepageeffect>
+			<name>ZigZag</name>
+			<Duration>5</Duration>
+		</msiepageeffect>
+		<lastarchivename>Mon archive numéro 1</lastarchivename>
+		<uniqueid>391976b060b186304f61f9501a18c367</uniqueid>
+		<rss>
+			<enabled>1</enabled>
+		</rss>
+		<itemcartlinks>1</itemcartlinks>
+		<useshipping>1</useshipping>
+		<music>
+			<mode>nomusic</mode>
+			<fullfilename/>
+			<safefilename/>
+		</music>
+		<globalpassword/>
+	</general>
+	<multilingual>
+		<languages/>
+	</multilingual>
+	<host>
+		<hide_password>0</hide_password>
+		<host_name>&lt;Personnaliser&gt;</host_name>
+		<ftp_server>ftp.monsitemapassion.v-info.info/public_html</ftp_server>
+		<remote_site>https://cpanel.virtual-info.info/</remote_site>
+		<space>200</space>
+		<ftp_passive>1</ftp_passive>
+		<login>monsitem</login>
+		<id>monsitem</id>
+		<publish_chk_sum>C806FFD0F983D734ECA6A64C1DF85CFBB6</publish_chk_sum>
+		<xfiles>¤¤START¤¤¤¤END¤¤</xfiles>
+		<subdomain/>
+		<allow_fast_update>1</allow_fast_update>
+		<backup_after_publish>1</backup_after_publish>
+		<fastpublish>1</fastpublish>
+		<empty_remote>0</empty_remote>
+		<publish_succeeded>1</publish_succeeded>
+	</host>
+	<fields/>
+	<parastyles/>
+</site>
